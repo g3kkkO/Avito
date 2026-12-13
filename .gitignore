@@ -1,0 +1,44 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# CatBoost training artifacts
+catboost_info/
+
+# Local datasets (download separately; do not commit large data files)
+train.csv
+train.csv.gz
+test.csv
+test.csv.gz
+
+# Precomputed embeddings (large files; keep locally in emb/)
+emb/
+
+# Trained model artifacts
+ranker
+ranker.cbm
+*.cbm
+
+# Generated prediction files
+submission.csv
+submission-top10
+submission-top10.txt
+submission_compact.txt
+
+# Logs
+*.log
