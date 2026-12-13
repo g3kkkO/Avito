@@ -58,19 +58,7 @@ jupyter notebook
 
 Код генерации эмбеддингов в `final.ipynb` отсутствует. Для запуска необходимо использовать предварительно рассчитанные файлы `.npy` и `.json`, размещённые в папке `emb`.
 
-Исходные пути к файлам эмбеддингов записаны для Windows. При запуске на Linux или macOS замените в функции `get_emd` конструкции:
 
-```python
-f'emb\\{df_name}_{col}.npy'
-f'emb\\{df_name}_{col}.json'
-```
-
-на:
-
-```python
-Path("emb") / f"{df_name}_{col}.npy"
-Path("emb") / f"{df_name}_{col}.json"
-```
 
 ## Описание решения
 
